@@ -7,6 +7,9 @@
 
 # **HomePage**
 * homepage photo list
+* photo index container
+  * photo index
+   * photo index item
 [[https://s15.postimg.cc/4aqto11m3/homepage.png]]
 
 # **Login**
@@ -20,8 +23,8 @@
 
 # **Feed**
 * feed photo list container
-* feed photo list
-* feed photo list item
+  * feed photo list
+    * feed photo list item
 * name and profile pic will be a link to that users profile 
 * photo will be a link to photo show page 
 *like is a like toggle button
@@ -29,8 +32,8 @@
 
 # **Profile page**
 * photo index container
-* photo index
-* photo index item
+  * photo index
+   * photo index item
 [[https://s15.postimg.cc/z6clsu657/profilepage.png]]
 
 # **Edit Profile**
@@ -39,14 +42,14 @@
 
 # **notification**
 * notification index container
-* notification index
-* notification index item
+  * notification index
+   * notification index item
 [[https://s15.postimg.cc/4vag4dzmz/notification.png]]
 
 # **Photo show**
 * comment index container
-* comments index 
-* comments index item 
+  * comments index 
+  * comments index item 
 * name and profile pic are links to page 
 * follow and like
 [[https://s15.postimg.cc/qyf9llqrv/picture_show.png]]
@@ -57,7 +60,7 @@
 [[https://s15.postimg.cc/jkzvmjjjv/newphoto.png]]
 
 # **Discover**
-*discover photos container 
-*discover photos index 
-*discover photos items
+* photos index container 
+  *photos index 
+   *photos items
 [[https://s15.postimg.cc/c6aju3d2z/discover.png]]
