@@ -23,3 +23,7 @@ Schema Information
 # **Follows**
 
 [[https://s15.postimg.cc/x8yf8d4hn/Follows.png]]
+
+# **Feeds**
+
+[[https://s33.postimg.cc/ugi5q9tj3/feeds.png]]
