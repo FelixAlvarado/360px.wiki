@@ -2,11 +2,11 @@ Schema Information
 
 # **Users**
 
-[[https://s15.postimg.cc/58ubnovrv/users.png]]
+[[https://s33.postimg.cc/3s8brzxzz/user.png]]
 
 # **Pictures**
 
-[[https://s15.postimg.cc/vtwujcdln/pictures.png]]
+[[https://s33.postimg.cc/coj3vm3y7/pictures.png]]
 
 # **Comments**
 
