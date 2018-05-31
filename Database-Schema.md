@@ -14,7 +14,7 @@ Schema Information
 
 # **Notifications**
 
-[[https://s15.postimg.cc/b9s0kxifv/Notifications.png]]
+[[https://s15.postimg.cc/51bqoqeej/notifcations.png]]
 
 # **Likes**
 
