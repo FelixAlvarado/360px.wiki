@@ -6,7 +6,7 @@
          username: 'username1',
          profile_url: 'url',
          cover_url: 'url',
-         followers: 6,
+         follower_ids: [3,5,7],
          affection: 50,
          followings: 4,
          new_notifications: true,
@@ -17,7 +17,7 @@
          username: 'username2',
          profile_url: 'url',
          cover_url: 'url',
-         followers: 97,
+         follower_ids: [1,5,9],
          affection: 90,
          followings: 7,
          new_notifications: false,
@@ -28,7 +28,7 @@
       1:{
          id:1,
          title: 'title1',
-         likes: 7,
+         liker_ids: [3,4,5],
          image_url: 'url',
          comment_ids: [6,7,10],
          uploader_id: 4
@@ -36,7 +36,7 @@
       2:{
          id:2,
          title: 'title2',
-         likes: 8,
+         liker_ids: [5,8,11],
          image_url: 'url',
          comment_ids: [1,5,11],
          uploader_id: 8
