@@ -17,11 +17,12 @@
 
 # Photos 
 * POST api/photos - creates photo
-* GET api/photos - gets  all photos
+* GET api/photos - gets  all photos for a particular user
+* GET api/photo/:id - gets a photo based on id
  
 # Notifications 
-* GET api/notifications - gets all notifications
+* GET api/notifications - gets all notifications for a particular user
 
 # Feeds 
-* GET api/feeds - gets feed data for the different pages 
+* GET api/feeds - gets feed data for the different pages for a particular user
 
