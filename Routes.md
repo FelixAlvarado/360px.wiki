@@ -23,5 +23,5 @@
 * GET api/notifications - gets all notifications
 
 # Feeds 
-*GET api/feeds - gets feed data for the different pages 
+* GET api/feeds - gets feed data for the different pages 
 
