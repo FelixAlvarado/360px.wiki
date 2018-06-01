@@ -2,9 +2,9 @@
 
 * /login
 * /signup
-*/feed - newfeed of photos from followers
+* /feed - newfeed of photos from followers
 * /users/:id - user profile 
-*/users/:edit - updating profile photo, cover photo, or user description
+* /users/:edit - updating profile photo, cover photo, or user description
 * /photos/:id - photo show 
 * /photos/new - uploading a new photo 
 * /discover - discover pages with photos from other users, or things that wouldn't be on newfeed
@@ -27,5 +27,3 @@
 
 # Feeds 
 * GET api/feeds - gets feed data for the different pages based on current user
-
-#follows
