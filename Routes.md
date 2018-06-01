@@ -14,15 +14,18 @@
 # Users
 * POST api/users - creates user
 * PATCH api/user/:id - updates user info
+* GET api/user/:id - gets user info
 
 # Photos 
 * POST api/photos - creates photo
-* GET api/photos - gets  all photos for a particular user
+* GET api/photos/:user_id - gets  all of a users photos they have posted
 * GET api/photo/:id - gets a photo based on id
  
 # Notifications 
-* GET api/notifications - gets all notifications for a particular user
+* GET api/notifications - gets all notifications for the current user
+* POST api/notifications - posts new notifications to modal
 
 # Feeds 
-* GET api/feeds - gets feed data for the different pages for a particular user
+* GET api/feeds - gets feed data for the different pages based on current user
 
+#follows
