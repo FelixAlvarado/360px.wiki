@@ -19,8 +19,9 @@
 * POST api/photos - creates photo
 * GET api/photos - gets  all photos
  
-#Notifications 
+# Notifications 
 * GET api/notifications - gets all notifications
 
-#Feeds 
+# Feeds 
 *GET api/feeds - gets feed data for the different pages 
+
