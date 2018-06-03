@@ -26,4 +26,4 @@ Schema Information
 
 # **Feeds**
 
-[[https://s33.postimg.cc/ugi5q9tj3/feeds.png]]
+[[https://s15.postimg.cc/6u96jt6qj/feeds.png]]
