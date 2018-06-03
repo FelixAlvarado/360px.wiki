@@ -23,6 +23,6 @@
 * There will be an edit profile button where users can . upload their profile picture, cover photo, and change their description
 * Users will be able to click on the displayed photos to see an enlarged version
 
-# **Bonus (If I achieve the previous MVPs within the 10 days)**
+# **Bonus (If I achieve the previous MVPs well before the project due date)**
 * Notifications that will let users know when someone has followed them
 * A discover page that will show a trending and fresh photo feed
