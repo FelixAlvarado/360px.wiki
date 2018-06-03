@@ -19,3 +19,5 @@ Schema Information
 # **Feeds**
 
 [[https://s15.postimg.cc/6u96jt6qj/feeds.png]]
+
+Please note that the notifications and trending/fresh feeds are part of the bonuses that I specify in the MVP list. I will not work on these until the core MVP list is completed.
