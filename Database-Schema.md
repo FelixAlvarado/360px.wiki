@@ -2,7 +2,7 @@ Schema Information
 
 # **Users**
 
-[[https://s15.postimg.cc/660c0mv3f/user.png]]
+[[https://s15.postimg.cc/ug5pv403v/user.png]]
 
 # **Pictures**
 
