@@ -1,3 +1,5 @@
+My site will be 360px. A clone of 500px that allows users to upload photos and view pictures that other users have uploaded.
+
 # **1.New account creation with demo login**
 
 # **2.Hosting on Heroku**
