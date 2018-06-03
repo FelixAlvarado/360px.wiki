@@ -59,3 +59,5 @@
   *photos index 
    *photos items
 [[https://s15.postimg.cc/c6aju3d2z/discover.png]]
+
+Please note that the notifications and trending/fresh feeds are part of the bonuses that I specified in the MVP list. I will not work on these until the core MVP list is completed.
