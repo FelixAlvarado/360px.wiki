@@ -8,17 +8,9 @@ Schema Information
 
 [[https://s33.postimg.cc/coj3vm3y7/pictures.png]]
 
-# **Comments**
-
-[[https://s15.postimg.cc/hnh3o55bf/Comments.png]]
-
 # **Notifications**
 
 [[https://s15.postimg.cc/51bqoqeej/notifcations.png]]
-
-# **Likes**
-
-[[https://s15.postimg.cc/6b4i6foxn/Likes.png]]
 
 # **Follows**
 
