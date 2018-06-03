@@ -2,15 +2,15 @@ Schema Information
 
 # **Users**
 
-[[https://s33.postimg.cc/3s8brzxzz/user.png]]
+[[https://s15.postimg.cc/660c0mv3f/user.png]]
 
 # **Pictures**
 
-[[https://s33.postimg.cc/coj3vm3y7/pictures.png]]
+[[https://s15.postimg.cc/dn9jfxcxn/picture.png]]
 
 # **Notifications**
 
-[[https://s15.postimg.cc/51bqoqeej/notifcations.png]]
+[[https://s15.postimg.cc/67a9uapa3/notifications.png]]
 
 # **Follows**
 
