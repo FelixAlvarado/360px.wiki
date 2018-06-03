@@ -46,12 +46,8 @@
 [[https://s15.postimg.cc/4vag4dzmz/notification.png]]
 
 # **Photo show**
-* comment index container
-  * comments index 
-  * comments index item 
-* name and profile pic are links to page 
-* follow and like
-[[https://s15.postimg.cc/qyf9llqrv/picture_show.png]]
+* shows enlarged version of photo
+[[https://s15.postimg.cc/3siea2yt7/photo_show.png]]
 
 # **create photo/cover/profile pic**
 *title is only an option for photo
