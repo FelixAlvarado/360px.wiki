@@ -27,3 +27,5 @@
 
 # Feeds 
 * GET api/feeds - gets feed data for the different pages based on current user
+
+Please note that the notifications and trending/fresh feeds are part of the bonuses that I specified in the MVP list. I will not work on these until the core MVP list is completed.
