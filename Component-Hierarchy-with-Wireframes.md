@@ -27,7 +27,6 @@
     * feed photo list item
 * name and profile pic will be a link to that users profile 
 * photo will be a link to photo show page 
-*like is a like toggle button
 [[https://s15.postimg.cc/hm6qyweh7/newsfeed.png]]
 
 # **Profile page**
