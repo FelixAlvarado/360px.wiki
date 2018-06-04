@@ -14,8 +14,15 @@ Schema Information
 
 
 # **Pictures**
+| Column Name          | Data Type | Details               |
+|----------------------|-----------|-----------------------|
+| id                   | integer   | Primary key, not null |
+| title                | string    |                       |
+| image_url            | string    | Null false            |
+| uploader_id          | integer   | not null              |
+| uploader_username    | string    | not null              |
+| uploader_profile_url | string    | not null              |
 
-[[https://s15.postimg.cc/dn9jfxcxn/picture.png]]
 
 # **Notifications**
 
