@@ -35,7 +35,11 @@ Schema Information
 
 # **Follows**
 
-[[https://s15.postimg.cc/x8yf8d4hn/Follows.png]]
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| leader_id   | integer   | not null, indexed     |
+| follower_id | integer   | indexed, not null     |
 
 # **Feeds**
 
