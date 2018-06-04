@@ -9,7 +9,7 @@
          cover_url: 'url',
          follower_ids: [3,5,7],
          affection: 50,
-         followings: 4,
+         following_ids: [3,6,8],
          new_notifications: true,
          description: 'cool',
          notification_ids: [2,7,5],
@@ -22,7 +22,7 @@
          cover_url: 'url',
          follower_ids: [1,5,9],
          affection: 90,
-         followings: 7,
+         following_ids: [2,5,7],
          new_notifications: false,
          description: 'creative',
          notification_ids: [2,4,6],
@@ -69,15 +69,18 @@
        3:{
          id:1,
          user_id: 3,
-         trending: [1,4,3],
-         fresh: [4,6,7],
-         newsfeed: [5,7,3]
+         trending_ids: [1,4,3],
+         fresh_ids: [4,6,7],
+         newsfeed_ids: [5,7,3]
         }
         },
       errors: {
          login: ["Incorrect username or password"],
          signup: ["Both username and password must be filled out"],
        },
+     session:{
+           id:76
+      }
       }
 }
 ```
