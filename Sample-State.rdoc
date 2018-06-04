@@ -10,7 +10,9 @@
          affection: 50,
          followings: 4,
          new_notifications: true,
-         description: 'cool'
+         description: 'cool',
+         notification_ids: [2,7,5],
+         photo_ids: [4,8,3]
         },
       2:{
          id:2,
@@ -21,7 +23,9 @@
          affection: 90,
          followings: 7,
          new_notifications: false,
-         description: 'creative'
+         description: 'creative',
+         notification_ids: [2,4,6],
+         photo_ids: [4,8,10]
         }
         },
    pictures:{
