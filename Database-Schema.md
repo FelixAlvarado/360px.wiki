@@ -25,8 +25,13 @@ Schema Information
 
 
 # **Notifications**
+| Column Name  | Data Type | Details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | Primary key, not null |
+| user_id      | integer   | nut null, indexed     |
+| initiator_id | integer   | not null              |
+| message      | string    | not null, indexed     |
 
-[[https://s15.postimg.cc/67a9uapa3/notifications.png]]
 
 # **Follows**
 
