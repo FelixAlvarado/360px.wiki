@@ -1,8 +1,17 @@
 Schema Information
 
 # **Users**
+| Column Name       | Data Type | Details                   |
+|-------------------|-----------|---------------------------|
+| Id                | Integer   | Primary key, not null     |
+| Username          | String    | Unique, not null, indexed |
+| password_digest   | String    | not null                  |
+| session_token     | String    | not null                  |
+| profile_url       | String    | not null                  |
+| cover_url         | String    | not null                  |
+| new_notifications | Boolean   | not null                  |
+| Description       | String    |                           |
 
-[[https://s15.postimg.cc/ug5pv403v/user.png]]
 
 # **Pictures**
 
