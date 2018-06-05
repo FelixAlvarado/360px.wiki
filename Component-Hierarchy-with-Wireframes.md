@@ -51,14 +51,15 @@
 [[https://s15.postimg.cc/3siea2yt7/photo_show.png]]
 
 # **create photo/cover/profile pic**
-*title is only an option for photo
-*single button page shows up first, then other view after a picture is selected 
+* photo create container
+* title is only an option for photo
+* single button page shows up first, then other view after a picture is selected 
 [[https://s15.postimg.cc/jkzvmjjjv/newphoto.png]]
 
 # **Discover**
 * photos feed containers (for tending and fresh)
-  *photos index 
-   *photos items
+  * photos index 
+   * photos items
 [[https://s15.postimg.cc/c6aju3d2z/discover.png]]
 
 Please note that the notifications and trending/fresh feeds are part of the bonuses that I specified in the MVP list. I will not work on these until the core MVP list is completed.
