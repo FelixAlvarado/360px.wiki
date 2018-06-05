@@ -4,7 +4,7 @@
 * /signup
 * /feed - newfeed of photos from followers
 * /users/:id - user profile 
-* /users/:edit - updating profile photo, cover photo, or user description
+* /users/edit - updating profile photo, cover photo, or user description
 * /photos/:id - photo show 
 * /photos/new - uploading a new photo 
 
@@ -17,12 +17,12 @@
 * POST api/users - creates user
 * PATCH api/user/:id - updates user info
 * GET api/user/:id - gets user info
+* GET api/users/:user_id/photos - gets all photos that a user has posted
 
 # Photos 
 * POST api/photos - creates photo
-* GET api/photos/:user_id - gets  all of a users photos they have posted
 * GET api/photo/:id - gets a photo based on id
- 
+
 # Notifications 
 * GET api/notifications - gets all notifications for the current user
 * POST api/notifications - posts new notifications to modal
