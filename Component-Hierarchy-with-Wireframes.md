@@ -40,12 +40,6 @@
 * update form container
 [[https://s15.postimg.cc/c7fwa1zwb/editprofile.png]]
 
-# **notification**
-* notification index container
-* notification index
-* notification index item
-[[https://s15.postimg.cc/4vag4dzmz/notification.png]]
-
 # **Photo show**
 * shows enlarged version of photo
 [[https://s15.postimg.cc/3siea2yt7/photo_show.png]]
@@ -55,6 +49,16 @@
 * title is only an option for photo
 * single button page shows up first, then other view after a picture is selected 
 [[https://s15.postimg.cc/jkzvmjjjv/newphoto.png]]
+
+
+
+# **Bonus**
+
+# **notification**
+* notification index container
+* notification index
+* notification index item
+[[https://s15.postimg.cc/4vag4dzmz/notification.png]]
 
 # **Discover**
 * photos feed containers (for tending and fresh)
