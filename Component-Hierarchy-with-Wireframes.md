@@ -30,19 +30,20 @@
 [[https://s15.postimg.cc/hm6qyweh7/newsfeed.png]]
 
 # **Profile page**
+* user container (for showing user info)
 * photo index container
   * photo index
    * photo index item
 [[https://s15.postimg.cc/z6clsu657/profilepage.png]]
 
 # **Edit Profile**
-* update form
+* update form container
 [[https://s15.postimg.cc/c7fwa1zwb/editprofile.png]]
 
 # **notification**
 * notification index container
-  * notification index
-   * notification index item
+* notification index
+* notification index item
 [[https://s15.postimg.cc/4vag4dzmz/notification.png]]
 
 # **Photo show**
