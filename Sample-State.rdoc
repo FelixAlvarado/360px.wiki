@@ -20,8 +20,12 @@
         }
         },
    follows:{
-          follower_ids: [2,5,7],
-          following-ids: [3,4,6]
+          1:{followingId: 1,
+             followerId: 6
+             }
+         45:{followingId: 5,
+             followerId: 8
+             }
            },
    pictures:{
       1:{
