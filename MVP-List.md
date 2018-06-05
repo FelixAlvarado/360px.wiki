@@ -2,7 +2,7 @@ My site will be 360px. A clone of 500px that allows users to upload photos and v
 
 # **1.Hosting on Heroku (4/5/18)**
 
-# **2.New account creation with demo login (4/6/18,2 days)**
+# **2.New account creation with demo login (4/6/18, 2 days)**
 
 # **3. Posting pictures (4/7/18, 1 day)**
 * users can upload pictures with an optional title
