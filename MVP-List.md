@@ -11,7 +11,7 @@ My site will be 360px. A clone of 500px that allows users to upload photos and v
 * Each user will have follows and followers
 * Users, while logged on, can follow and unfollower other users by clicking the follow/unfollow button on their profile (completed with profile page) 
 
-# **5.Home feed (4/10/18, 2days)**
+# **5.Home feed (4/10/18, 2 days)**
 * Users will have a home feed upon logging in
 * The feed will consist of pictures from users they are following
 * Users will be able to click on the displayed photos to see an enlarged version
