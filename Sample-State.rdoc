@@ -5,73 +5,69 @@
       1:{
          id:1,
          username: 'username1',
-         profile_url: 'url',
-         cover_url: 'url',
-         follower_ids: [3,5,7],
+         profileUrl: 'url',
+         coverUrl: 'url',
+         followerIds: [3,5,7],
          affection: 50,
-         following_ids: [3,6,8],
-         new_notifications: true,
+         followingIds: [3,6,8],
+         newNotifications: true,
          description: 'cool',
-         notification_ids: [2,7,5],
-         photo_ids: [4,8,3]
+         notificationIds: [2,7,5],
+         photoIds: [4,8,3]
         },
       2:{
          id:2,
          username: 'username2',
-         profile_url: 'url',
-         cover_url: 'url',
-         follower_ids: [1,5,9],
+         profileUrl: 'url',
+         coverUrl: 'url',
+         followerIds: [1,5,9],
          affection: 90,
-         following_ids: [2,5,7],
-         new_notifications: false,
+         followingIds: [2,5,7],
+         newNotifications: false,
          description: 'creative',
-         notification_ids: [2,4,6],
-         photo_ids: [4,8,10]
+         notificationIds: [2,4,6],
+         photoIds: [4,8,10]
         }
         },
    pictures:{
       1:{
          id:1,
          title: 'title1',
-         liker_ids: [3,4,5],
-         image_url: 'url',
-         comment_ids: [6,7,10],
-         uploader_id: 4
+         likerIds: [3,4,5],
+         imageUrl: 'url',
+         commentIds: [6,7,10],
+         uploaderId: 4
         },
       2:{
          id:2,
          title: 'title2',
-         liker_ids: [5,8,11],
-         image_url: 'url',
-         comment_ids: [1,5,11],
-         uploader_id: 8
+         likerIds: [5,8,11],
+         imageUrl: 'url',
+         commentIds: [1,5,11],
+         uploaderId: 8
         }
         },
    notifications:{
       1:{
          id:1,
-         user_id: 3,
-         initiator_id: 6,
-         action: 'felix followed you',
-         object_id: 4,
-         object_type: 'user'
+         userId: 3,
+         initiatorId: 6,
+         action: 'felix followed you'
         },
       2:{
          id:2,
-         user_id: 6,
-         initiator_id:9,
-         action: 'felix liked your photo',
-         object_id: 7,
-         object_type: 'photo'
+         userId: 6,
+         initiatorId:9,
+         action: 'felix liked your photo'
         }
         },
    feeds:{
        3:{
          id:1,
-         user_id: 3,
-         trending_ids: [1,4,3],
-         fresh_ids: [4,6,7],
-         newsfeed_ids: [5,7,3]
+         userId: 3,
+         trendingIds: [1,4,3],
+         freshIds: [4,6,7],
+         newsfeedIds: [5,7,3]
         }
         },
       errors: {
