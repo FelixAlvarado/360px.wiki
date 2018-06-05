@@ -9,7 +9,6 @@ Schema Information
 | session_token     | String    | not null                  |
 | profile_url       | String    | not null                  |
 | cover_url         | String    | not null                  |
-| new_notifications | Boolean   | not null                  |
 | Description       | String    |                           |
 
 
@@ -19,11 +18,7 @@ Schema Information
 | id                   | integer   | Primary key, not null |
 | title                | string    |                       |
 | image_url            | string    | Null false            |
-| uploader_id          | integer   | not null              |
-| uploader_username    | string    | not null              |
-| uploader_profile_url | string    | not null              |
-
-
+| uploader_id          | integer   | not null, foreign key |
 
 
 # **Follows**
