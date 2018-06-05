@@ -7,6 +7,8 @@
 * /users/:edit - updating profile photo, cover photo, or user description
 * /photos/:id - photo show 
 * /photos/new - uploading a new photo 
+
+**Bonus**
 * /discover - discover pages with photos from other users, or things that wouldn't be on newfeed
 
 # **API Endpoints**
@@ -25,7 +27,7 @@
 * GET api/notifications - gets all notifications for the current user
 * POST api/notifications - posts new notifications to modal
 
-# Feeds 
-* GET api/feeds - gets feed data for the different pages based on current user
+# Feed 
+* GET api/feeds - gets feed data home feed based on current user
 
 Please note that the notifications and trending/fresh feeds are part of the bonuses that I specified in the MVP list. I will not work on these until the core MVP list is completed.
