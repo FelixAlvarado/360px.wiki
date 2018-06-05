@@ -1,13 +1,13 @@
 
 ***
 # **General**
-* Nav Bar 
+* Nav Bar (container)
 * Main Page
 
 
 # **HomePage**
 * homepage photo list
-* photo index container
+* photo home container
   * photo index
    * photo index item
 [[https://s15.postimg.cc/4aqto11m3/homepage.png]]
@@ -18,11 +18,11 @@
 [[https://s15.postimg.cc/wrg4uonnv/Login.png]]
 
 # **Sign Up**
-* new user
+* User Form Container
 [[https://s15.postimg.cc/f1eg9txa3/Signup.png]]
 
 # **Feed**
-* feed photo list container
+*  photo feed container
   * feed photo list
     * feed photo list item
 * name and profile pic will be a link to that users profile 
@@ -55,7 +55,7 @@
 [[https://s15.postimg.cc/jkzvmjjjv/newphoto.png]]
 
 # **Discover**
-* photos index container 
+* photos feed containers (for tending and fresh)
   *photos index 
    *photos items
 [[https://s15.postimg.cc/c6aju3d2z/discover.png]]
