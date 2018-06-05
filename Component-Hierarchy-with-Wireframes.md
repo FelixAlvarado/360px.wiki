@@ -42,7 +42,7 @@
 
 # **Photo show**
 * shows enlarged version of photo
-[[https://s15.postimg.cc/3siea2yt7/photo_show.png]]
+[[https://s33.postimg.cc/9smcv58zz/Screen_Shot_2018-06-05_at_11.42.55_AM.png]]
 
 # **create photo/cover/profile pic**
 * photo create container
