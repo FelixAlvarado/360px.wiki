@@ -37,11 +37,11 @@
          uploaderId: 8
         }
         },
-      errors: {
+   errors: {
          login: ["Incorrect username or password"],
          signup: ["Both username and password must be filled out"],
        },
-     session:{
+   session:{
            id:76
       }
       }
