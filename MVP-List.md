@@ -28,4 +28,4 @@ My site will be 360px. A clone of 500px that allows users to upload photos and v
 
 # **Bonus (If I achieve the previous MVPs well before the project due date)**
 * Notifications that will let users know when someone has followed them
-* A discover page that will show a trending and fresh photo feed
+* A discover page that will show a feed of the newest photos consisting mostly of pictures the user isn't following.
